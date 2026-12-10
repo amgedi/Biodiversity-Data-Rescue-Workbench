@@ -1,2 +1,2 @@
 # Optional file-backed large-investigation encrypted portability; bundled for desktop.
-cryptography==50.0.2
+cryptography==51.0.1
